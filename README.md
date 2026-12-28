@@ -30,8 +30,6 @@ Ju falemnderit hartuesve të veprave të mësipërme:
 
 ![ekran2a](https://user-images.githubusercontent.com/15838230/162149387-e2c60cfc-1633-4625-977b-10555f2cab83.png)
 
-Ky program mund të tregojë gabimet drejtshkrimore në gjuhën shqipe. Përdoret në aplikacionet si [LibreOffice](https://www.libreoffice.org), që shfrytëzojnë paketën [hunspell](https://hunspell.github.io) për rregullat ortografike.
+Hapni një dokument shqip (të jetë përzgjedhur gjuha shqipe si *Text Language*) dhe vëreni fjalët e nënvizuara me të kuqe. Ato që janë shkruar gabim mund t'i klikoni me tastin e djathtë të mausit. Programi do ju sugjerojë variantin e korrektuar. Disa fjalë me vizë të kuqe, që ju e dini se janë shkruar saktë, mund t'i shtoni siç janë në fjalorin tuaj personal pas klikimit me të djathtën.
 
-Në LibreOffice mund të instalohet si një "funksion shtesë" (nëpërmjet *Extension Manager*). Variantin e ri të korrektorit e gjeni në faqen [Releases](https://github.com/bgodole/korrektori/releases) ose në [LibreOffice Extensions](https://extensions.libreoffice.org/).
-
-Më tej, hapni një dokument shqip dhe analizoni gabimet drejtshkrimore (duke zgjedhur gjuhën shqipe në *Text Language*). Vëreni fjalët e nënvizuara me të kuqe. Kur i klikoni ato me tastin e djathtë të mausit, ju sugjerohet ta korrektoni fjalën e gabuar ose ta shtoni në fjalorin tuaj personal, në rast se jeni të sigurt që është shkruar saktë.
+Ky program është integruar zyrtarisht në [Collabora Office](https://www.collaboraoffice.com). Mund të instalohet si [shtesë](https://extensions.libreoffice.org/en/extensions/show/99564) edhe në LibreOffice ose në aplikacionet e tjera që shfrytëzojnë paketën [hunspell](https://hunspell.github.io) për rregullat ortografike.
